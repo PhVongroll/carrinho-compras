@@ -1,7 +1,5 @@
 let valorTotal = 0;
-document.getElementById('lista-produtos').innerHTML = '';
-document.getElementById('valor-total').innerHTML = `R$ 0,00`;
-
+limpar();
 
 function adicionar() {
     let produto = document.getElementById('produto').value;
@@ -24,8 +22,6 @@ function adicionar() {
     document.getElementById('quantidade').value = '';
 
 }
-
-
 
 function limpar() {
     valorTotal = 0;
